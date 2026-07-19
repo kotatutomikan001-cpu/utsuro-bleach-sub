@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MQD0CVKK5X"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-MQD0CVKK5X');
+    </script>
+
+    <meta charset="UTF-8">
+    <title>氷室うつろさん BLEACH Rebirth of Souls 配信用 護廷十三隊一覧表</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #1a1a1a;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+        h1 {
+            color: #ffffff;
+            text-shadow: 2px 2px 4px #000;
+            text-align: center;
+            max-width: 800px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+        .utsuro-highlight { color: #87ceeb; }
+        .bleach-highlight { color: #e50914; }
+        
+        .notice-text {
+            font-size: 0.85em;
+            color: #aaa;
+            text-align: center;
+            max-width: 600px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            background-color: #252525;
+            padding: 10px 15px;
+            border-radius: 5px;
+            border-left: 4px solid #e50914;
+        }
+        .btn-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            max-width: 800px;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        .ex-relation-container {
+            margin-top: 15px;
+            margin-bottom: 30px;
+            border-top: 1px dashed #555;
+            padding-top: 15px;
+            width: 100%;
+            max-width: 800px;
+            display: flex;
+            justify-content: center;
+        }
+        .squad-btn {
+            background-color: #333;
+            color: #fff;
+            border: 2px solid #555;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        .squad-btn:hover {
+            background-color: #e50914;
+            border-color: #fff;
+        }
+        .zero-btn:hover {
+            background-color: #ffc107;
+            border-color: #fff;
+            color: #000;
+        }
+        .ex-btn:hover {
+            background-color: #9c27b0;
+            border-color: #fff;
+        }
+        .info-box {
+            background-color: #222;
+            border: 3px solid #e50914;
+            padding: 20px;
+            width: 100%;
+            max-width: 500px;
+            border-radius: 5px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            position: relative;
+        }
+        .info-title {
+            font-size: 1.5em;
+            border-bottom: 2px solid #555;
+            padding-bottom: 5px;
+            margin-top: 0;
+            color: #ffc107;
+        }
+        .position-title {
+            font-size: 1.0em;
+            color: #aaa;
+            margin-top: 15px;
+            margin-bottom: 2px;
+            font-weight: bold;
+        }
+        .char-name {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin: 0;
+        }
+        .char-kana {
+            font-size: 0.8em;
+            color: #ccc;
+            margin: 0;
+        }
+        .zanpakuto-area {
+            font-size: 0.9em;
+            color: #00bcd4;
+            margin: 2px 0 0 0;
+            font-weight: bold;
+        }
+        .zanpakuto-kana {
+            font-size: 0.7em;
+            color: #80deea;
+            margin: 0;
+        }
+        .dead-tag {
+            color: #e50914;
+            font-size: 0.85em;
+            margin-left: 8px;
+            font-weight: bold;
+        }
+        .interactive-tag {
+            cursor: pointer;
+            text-decoration: underline;
+            transition: all 0.2s;
+            display: inline-block;
+        }
+        .interactive-tag:hover {
+            color: #ff4a5a;
+            text-shadow: 0 0 8px rgba(229, 9, 20, 0.8);
+            transform: scale(1.1);
+        }
+        .nickname-tag {
+            color: #ffffff;
+            font-size: 0.85em;
+            margin-left: 8px;
+            font-weight: bold;
+        }
+        .fire-char { color: #e50914; }
+        .water-char { color: #87ceeb; }
+        .kill-char { color: #ffffff; }
+
+        .dynamic-position {
+            animation: fadeIn 0.3s ease-in-out;
+            margin-bottom: 10px;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* アナログノイズ砂嵐 */
+        #noiseOverlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: repeating-linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85) 2px, transparent 2px, transparent 4px),
+                        repeating-linear-gradient(90deg, rgba(255,255,255,0.12), rgba(255,255,255,0.12) 1px, transparent 1px, transparent 3px);
+            background-color: #111111;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 9998;
+        }
+        .run-noise {
+            opacity: 0.95 !important;
+            animation: staticNoise 0.05s infinite;
+        }
+        @keyframes staticNoise {
+            0% { background-position: 0 0; }
+            50% { background-position: 10px 20px; }
+            100% { background-position: -5px -10px; }
+        }
+
+        /* 飛び散るガラス破片コンテナ */
+        #shatterContainer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 9997;
+            perspective: 1000px;
+        }
+        
+        /* 飛び散るガラス破片パーツ */
+        .glass-shard {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.25);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(2px);
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+            transform-style: preserve-3d;
+            will-change: transform, opacity;
+        }
+
+        /* 画面中央のヒビ割れ */
+        #glassOverlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: transparent;
+            pointer-events: none;
+            z-index: 9996;
+            opacity: 0;
+        }
+        .cracked {
+            opacity: 1 !important;
+            background-image: 
+                radial-gradient(circle at 50% 50%, #ffffff 0%, rgba(255,255,255,0.8) 4px, transparent 15px),
+                linear-gradient(28deg, transparent 49.3%, rgba(255,255,255,0.85) 50%, transparent 50.7%),
+                linear-gradient(115deg, transparent 49.3%, rgba(255,255,255,0.75) 50%, transparent 50.7%),
+                linear-gradient(-55deg, transparent 49.4%, rgba(255,255,255,0.85) 50%, transparent 50.6%),
+                linear-gradient(-135deg, transparent 49.4%, rgba(255,255,255,0.65) 50%, transparent 50.6%),
+                radial-gradient(circle at 50% 50%, transparent 40px, rgba(255,255,255,0.5) 43px, transparent 48px),
+                radial-gradient(circle at 50% 50%, transparent 110px, rgba(255,255,255,0.3) 114px, transparent 118px);
+            box-shadow: inset 0 0 120px rgba(255,255,255,0.25);
+        }
+
+        /* セリフテキスト */
+        #kyokasuigetsuText {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.9);
+            font-size: 3.8em;
+            font-weight: 900;
+            color: #ffffff;
+            text-shadow: 0 0 20px #000000, 0 0 40px #333333;
+            letter-spacing: 0.25em;
+            white-space: nowrap;
+            z-index: 9999;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            font-family: 'Yu Mincho', 'Hiragino Mincho Pro', serif;
+        }
+        #kyokasuigetsuText.show {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 演出用レイヤー -->
+    <div id="noiseOverlay"></div>
+    <div id="glassOverlay"></div>
+    <div id="shatterContainer"></div>
+    <div id="kyokasuigetsuText">砕けろ、鏡花水月</div>
+
+    <!-- 見出し -->
+    <h1>
+        <span class="utsuro-highlight">氷室うつろさん</span><br>
+        <span class="bleach-highlight">BLEACH Rebirth of Souls 配信用</span><br>
+        護廷十三隊一覧表
+    </h1>
+
+    <div class="notice-text">
+        ※氷室うつろさんのBLEACH Rebirth of Souls配信に沿って更新していますので、<br>
+        未登場のキャラ及び名前の判明していないキャラは「？？？」としております。
+    </div>
+
+    <div class="btn-container" id="btnContainer"></div>
+    <div class="ex-relation-container" id="exBtnContainer"></div>
+
+    <div class="info-box">
+        <h2 class="info-title" id="squadName">隊を選択してください</h2>
+        
+        <div id="standardPositions">
+            <div class="position-title" id="roleTitle1">隊長</div>
+            <p class="char-name" id="captainName">---</p>
+            <p class="char-kana" id="captainKana">---</p>
+            <div id="captainZanpakuto"></div>
+
+            <div id="role2Container">
+                <div class="position-title" id="roleTitle2">副隊長</div>
+                <p class="char-name" id="lieutenantName">---</p>
+                <p class="char-kana" id="lieutenantKana">---</p>
+                <div id="lieutenantZanpakuto"></div>
+            </div>
+        </div>
+
+        <div id="specialPosition" style="display: none; text-align: center; padding: 20px 0;">
+            <p class="char-name" id="specialName" style="font-size: 1.8em; color: #87ceeb;">---</p>
+            <p class="char-kana" id="specialKana" style="font-size: 1.0em;">---</p>
+            <div id="specialZanpakuto"></div>
+        </div>
+
+        <div id="dynamicSeats"></div>
+    </div>
+
+<script>
+let isKyokasuigetsuActivated = false;
+
+const squadData = {
+    1: { 
+        name: "一番隊", 
+        captain: "山本元柳斎重國", captainKana: "やまもとげんりゅうさいしげくに", 
+        captainZanpakuto: "？？？", captainZanpakutoKana: "？？？",
+        lieutenant: "？？？", lieutenantKana: "？？？",
+        lieutenantZanpakuto: "？？？", lieutenantZanpakutoKana: "？？？"
+    },
+    2: { 
+        name: "二番隊", 
+        captain: "？？？", captainKana: "？？？", 
+        captainZanpakuto: "？？？", captainZanpakutoKana: "？？？",
+        lieutenant: "？？？", lieutenantKana: "？？？",
+        lieutenantZanpakuto: "？？？", lieutenantZanpakutoKana: "？？？"
+    },
+    3: { 
+        name: "三番隊", 
+        getCaptain: () => isKyokasuigetsuActivated 
+            ? '市丸ギン<span class="nickname-tag">（ワビスケ）</span><span class="dead-tag">（離反）</span>' 
+            : '市丸ギン<span class="nickname-tag">（ワビスケ）</span>',
+        captainKana: "いちまるぎん",
+        captainZanpakuto: "神鎗", captainZanpakutoKana: "しんそう",
+        lieutenant: "吉良イヅル", lieutenantKana: "きらいづる",
+        lieutenantZanpakuto: "侘助", lieutenantZanpakutoKana: "わびすけ"
+    },
+    4: { 
+        name: "四番隊", 
+        captain: "卯ノ花烈", captainKana: "うのはなれつ", 
+        captainZanpakuto: "？？？", captainZanpakutoKana: "？？？",
+        lieutenant: "？？？", lieutenantKana: "？？？",
+        lieutenantZanpakuto: "？？？", lieutenantZanpakutoKana: "？？？",
+        member: "山田花太郎", memberKana: "やまだはなたろう",
+        memberZanpakuto: "？？？", memberZanpakutoKana: "？？？"
+    },
+    5: { 
+        name: "五番隊", 
+        // ★【封印維持】クリックイベントなしの通常の（死亡）タグを維持！
+        getCaptain: () => isKyokasuigetsuActivated 
+            ? '藍染惣右介<span class="dead-tag" style="text-decoration: line-through; opacity: 0.6;">（死亡）</span><span class="dead-tag">（離反）</span>' 
+            : '藍染惣右介<span class="dead-tag interactive-tag" onclick="triggerKyokasuigetsu(event)">（死亡）</span>',
+        captainKana: "あいぜんそうすけ", 
+        captainZanpakuto: "？？？", captainZanpakutoKana: "？？？",
+        lieutenant: "雛森桃", lieutenantKana: "ひなもりもも",
+        lieutenantZanpakuto: "飛梅", lieutenantZanpakutoKana: "とびうめ"
+    },
+    6: { 
+        name: "六番隊", 
+        captain: "朽木白哉", captainKana: "くちきびゃくや", 
+        captainZanpakuto: "千本桜", captainZanpakutoKana: "せんぼんざくら",
+        lieutenant: "阿散井恋次", lieutenantKana: "あばらいれんじ",
+        lieutenantZanpakuto: "蛇尾丸", lieutenantZanpakutoKana: "ざびまる"
+    },
+    7: { 
+        name: "七番隊", 
+        captain: "狛村左陣", captainKana: "こまむらさじん", 
+        captainZanpakuto: "？？？", captainZanpakutoKana: "？？？",
+        lieutenant: "射場鉄左衛門", lieutenantKana: "いばてつざえもん",
+        lieutenantZanpakuto: "？？？", lieutenantZanpakutoKana: "？？？"
+    },
+    8: { 
+        name: "八番隊", 
+        captain: "京楽春水", captainKana: "きょうらくしゅんすい", 
+        captainZanpakuto: "？？？", captainZanpakutoKana: "？？？",
+        lieutenant: "伊勢七緒", lieutenantKana: "いせななお",
+        lieutenantZanpakuto: "？？？", lieutenantZanpakutoKana: "？？？"
+    },
+    9: { 
+        name: "九番隊", 
+        getCaptain: () => isKyokasuigetsuActivated 
+            ? '東仙要<span class="dead-tag">（離反）</span>' 
+            : '東仙要',
+        captainKana: "とうせんかなめ", 
+        captainZanpakuto: "？？？", captainZanpakutoKana: "？？？",
+        lieutenant: "檜佐木修兵", lieutenantKana: "ひさぎしゅうへい",
+        lieutenantZanpakuto: "？？？", lieutenantZanpakutoKana: "？？？"
+    },
+    10: { 
+        name: "十番隊", 
+        captain: "日番谷冬獅郎", captainKana: "ひつがやとうしろう", 
+        captainZanpakuto: "？？？", captainZanpakutoKana: "？？？",
+        lieutenant: "松本乱菊", lieutenantKana: "まつもとらんぎく",
+        lieutenantZanpakuto: "？？？", lieutenantZanpakutoKana: "？？？"
+    },
+    11: { 
+        name: "十一番隊", 
+        captain: "更木剣八", captainKana: "ざらきけんぱち", 
+        captainZanpakuto: "？？？", captainZanpakutoKana: "？？？",
+        lieutenant: "草鹿やちる", lieutenantKana: "くさじしやちる",
+        lieutenantZanpakuto: "？？？", lieutenantZanpakutoKana: "？？？",
+        third: "斑目一角", thirdKana: "まだらめいっかく",
+        thirdZanpakuto: "鬼灯丸", thirdZanpakutoKana: "ほおずきまる",
+        fifth: "綾瀬川弓親", fifthKana: "あやせがわゆみちか",
+        fifthZanpakuto: "？？？", fifthZanpakutoKana: "？？？"
+    },
+    12: { 
+        name: "十二番隊", 
+        captain: "涅マユリ", captainKana: "くろつちまゆり", 
+        captainZanpakuto: "疋殺地蔵", captainZanpakutoKana: "あしそぎじぞう",
+        lieutenant: "涅ネム", lieutenantKana: "くろつちねむ",
+        lieutenantZanpakuto: "？？？", lieutenantZanpakutoKana: "？？？"
+    },
+    13: { 
+        name: "十三番隊", 
+        captain: "浮竹十四郎", captainKana: "うきたけじゅうしろう", 
+        captainZanpakuto: "？？？", captainZanpakutoKana: "？？？",
+        lieutenant: "？？？", lieutenantKana: "？？？",
+        lieutenantZanpakuto: "？？？", lieutenantZanpakutoKana: "？？？",
+        member: "朽木ルキア", memberKana: "くちきるきあ",
+        memberZanpakuto: "？？？", memberZanpakutoKana: "？？？"
+    },
+    
+    0: { 
+        name: "零番隊", 
+        isSpecial: true,
+        specialName: "氷室うつろ", specialKana: "ひむろうつろ",
+        specialZanpakuto: '<span class="fire-char">火</span><span class="water-char">水</span><span class="kill-char">殺し</span>', 
+        specialZanpakutoKana: '<span class="fire-char">か</span><span class="water-char">み</span><span class="kill-char">ごろし</span>'
+    },
+
+    ex: {
+        nameHtml: '元<ruby>尸魂界<rt>ソウル・ソサエティ</rt></ruby>関係者',
+        name: "元尸魂界関係者",
+        isExRelation: true,
+        person1: {
+            role: "元・隠密機動総司令官及び同第一分隊「刑軍」統括軍団長",
+            name: "四楓院夜一",
+            kana: "しほういんよるいち",
+            zanpakuto: "？？？",
+            zanpakutoKana: "？？？"
+        },
+        person2: {
+            role: "元・護廷十三隊十二番隊隊長・技術開発局初代局長",
+            name: "浦原喜助",
+            kana: "うらはらきすけ",
+            zanpakuto: "？？？",
+            zanpakutoKana: "？？？"
+        }
+    }
+};
+
+const extraSeats = [
+    { key: 'third', label: '三席' },
+    { key: 'fourth', label: '四席' },
+    { key: 'fifth', label: '五席' },
+    { key: 'member', label: '隊員' }
+];
+
+const btnContainer = document.getElementById('btnContainer');
+const btnOrder = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 0];
+
+btnOrder.forEach(i => {
+    const btn = document.createElement('button');
+    btn.className = 'squad-btn';
+    if (i === 0) {
+        btn.classList.add('zero-btn');
+    }
+    btn.innerText = squadData[i].name;
+    btn.onclick = function() { showSquad(i); };
+    btnContainer.appendChild(btn);
+});
+
+const exBtnContainer = document.getElementById('exBtnContainer');
+const exBtn = document.createElement('button');
+exBtn.className = 'squad-btn ex-btn';
+exBtn.innerText = squadData["ex"].name;
+exBtn.onclick = function() { showSquad("ex"); };
+exBtnContainer.appendChild(exBtn);
+
+function makeZanpakutoHTML(name, kana) {
+    if (!name) return '';
+    return `
+        <div class="dynamic-position">
+            <p class="zanpakuto-area">斬魄刀: ${name}</p>
+            <p class="zanpakuto-kana">${kana || ''}</p>
+        </div>
+    `;
+}
+
+let currentSquadNum = null;
+
+function showSquad(num) {
+    currentSquadNum = num;
+    const data = squadData[num];
+
+    if (data.nameHtml) {
+        document.getElementById('squadName').innerHTML = data.nameHtml;
+    } else {
+        document.getElementById('squadName').innerText = data.name;
+    }
+
+    const standardBox = document.getElementById('standardPositions');
+    const specialBox = document.getElementById('specialPosition');
+    const dynamicSeats = document.getElementById('dynamicSeats');
+    const role2Container = document.getElementById('role2Container');
+
+    document.getElementById('captainZanpakuto').innerHTML = '';
+    document.getElementById('lieutenantZanpakuto').innerHTML = '';
+    document.getElementById('specialZanpakuto').innerHTML = '';
+    dynamicSeats.innerHTML = '';
+    role2Container.style.display = 'block';
+
+    if (data.isSpecial) {
+        standardBox.style.display = 'none';
+        specialBox.style.display = 'block';
+        document.getElementById('specialName').innerText = data.specialName;
+        document.getElementById('specialKana').innerText = data.specialKana;
+        if (data.specialZanpakuto) {
+            document.getElementById('specialZanpakuto').innerHTML = makeZanpakutoHTML(data.specialZanpakuto, data.specialZanpakutoKana);
+        }
+    } else if (data.isExRelation) {
+        standardBox.style.display = 'block';
+        specialBox.style.display = 'none';
+        document.getElementById('roleTitle1').innerText = data.person1.role;
+        document.getElementById('captainName').innerText = data.person1.name;
+        document.getElementById('captainKana').innerText = data.person1.kana;
+        document.getElementById('captainZanpakuto').innerHTML = makeZanpakutoHTML(data.person1.zanpakuto, data.person1.zanpakutoKana);
+
+        document.getElementById('roleTitle2').innerText = data.person2.role;
+        document.getElementById('lieutenantName').innerText = data.person2.name;
+        document.getElementById('lieutenantKana').innerText = data.person2.kana;
+        document.getElementById('lieutenantZanpakuto').innerHTML = makeZanpakutoHTML(data.person2.zanpakuto, data.person2.zanpakutoKana);
+    } else {
+        standardBox.style.display = 'block';
+        specialBox.style.display = 'none';
+
+        if (num === 12) {
+            document.getElementById('roleTitle1').innerText = "隊長・技術開発局二代目局長";
+        } else {
+            document.getElementById('roleTitle1').innerText = "隊長";
+        }
+        document.getElementById('roleTitle2').innerText = "副隊長";
+
+        const finalCaptainName = (typeof data.getCaptain === 'function') ? data.getCaptain() : data.captain;
+        document.getElementById('captainName').innerHTML = finalCaptainName;
+        document.getElementById('captainKana').innerText = data.captainKana;
+        
+        document.getElementById('lieutenantName').innerText = data.lieutenant;
+        document.getElementById('lieutenantKana').innerText = data.lieutenantKana;
+
+        if (data.captainZanpakuto) {
+            document.getElementById('captainZanpakuto').innerHTML = makeZanpakutoHTML(data.captainZanpakuto, data.captainZanpakutoKana);
+        }
+        if (data.lieutenantZanpakuto) {
+            document.getElementById('lieutenantZanpakuto').innerHTML = makeZanpakutoHTML(data.lieutenantZanpakuto, data.lieutenantZanpakutoKana);
+        }
+
+        extraSeats.forEach(seat => {
+            if (data[seat.key]) {
+                const seatWrapper = document.createElement('div');
+                seatWrapper.className = 'dynamic-position';
+                const hasZanpakuto = data[seat.key + 'Zanpakuto'];
+                const zanpakutoHTML = hasZanpakuto ? makeZanpakutoHTML(data[seat.key + 'Zanpakuto'], data[seat.key + 'ZanpakutoKana']) : '';
+
+                seatWrapper.innerHTML = `
+                    <div class="position-title">${seat.label}</div>
+                    <p class="char-name">${data[seat.key]}</p>
+                    <p class="char-kana">${data[seat.key + 'Kana']}</p>
+                    ${zanpakutoHTML}
+                `;
+                dynamicSeats.appendChild(seatWrapper);
+            }
+        });
+    }
+}
+
+function playRealGlassShatter() {
+    try {
+        const audio = new Audio('shatter.mp3');
+        audio.volume = 0.8;
+        audio.play();
+    } catch (e) {
+        console.error("オーディオの再生に失敗しました:", e);
+    }
+}
+
+function spawn3DGlassParticles() {
+    const container = document.getElementById('shatterContainer');
+    container.innerHTML = '';
+    
+    const shardCount = 60; 
+    const windowWidth = window.innerWidth;
+    const windowHeight = window.innerHeight;
+    
+    const centerX = windowWidth / 2;
+    const centerY = windowHeight / 2;
+    
+    for (let i = 0; i < shardCount; i++) {
+        const shard = document.createElement('div');
+        shard.className = 'glass-shard';
+        
+        const w = 15 + Math.random() * 50;
+        const h = 15 + Math.random() * 50;
+        shard.style.width = `${w}px`;
+        shard.style.height = `${h}px`;
+        
+        const p1 = `${Math.random() * 40}% ${Math.random() * 40}%`;
+        const p2 = `${60 + Math.random() * 40}% ${Math.random() * 40}%`;
+        const p3 = `${Math.random() * 100}% ${60 + Math.random() * 40}%`;
+        shard.style.clipPath = `polygon(${p1}, ${p2}, ${p3})`;
+        
+        shard.style.left = `${centerX - w/2}px`;
+        shard.style.top = `${centerY - h/2}px`;
+        
+        container.appendChild(shard);
+        
+        const angle = Math.random() * Math.PI * 2;
+        const speed = 15 + Math.random() * 30;
+        let vx = Math.cos(angle) * speed;
+        let vy = Math.sin(angle) * speed - (8 + Math.random() * 12);
+        let px = centerX - w/2;
+        let py = centerY - h/2;
+        
+        let rx = Math.random() * 360;
+        let ry = Math.random() * 360;
+        let rz = Math.random() * 360;
+        const vrx = (Math.random() - 0.5) * 30;
+        const vry = (Math.random() - 0.5) * 30;
+        const vrz = (Math.random() - 0.5) * 30;
+        
+        const gravity = 0.9;
+        let opacity = 1;
+        
+        function updatePhysics() {
+            px += vx;
+            py += vy;
+            vy += gravity;
+            
+            vx *= 0.97;
+            vy *= 0.97;
+            
+            rx += vrx;
+            ry += vry;
+            rz += vrz;
+            
+            opacity -= 0.012;
+            
+            shard.style.transform = `translate3d(${px - (centerX - w/2)}px, ${py - (centerY - h/2)}px, ${py*0.25}px) rotateX(${rx}deg) rotateY(${ry}deg) rotateZ(${rz}deg)`;
+            shard.style.opacity = opacity;
+            
+            if (opacity > 0) {
+                requestAnimationFrame(updatePhysics);
+            } else {
+                shard.remove();
+            }
+        }
+        
+        requestAnimationFrame(updatePhysics);
+    }
+}
+
+function triggerKyokasuigetsu(event) {
+    event.stopPropagation();
+    
+    const noise = document.getElementById('noiseOverlay');
+    const glass = document.getElementById('glassOverlay');
+    const text = document.getElementById('kyokasuigetsuText');
+    
+    noise.classList.add('run-noise');
+    
+    setTimeout(() => {
+        text.classList.add('show');
+    }, 300);
+    
+    // ★【タメ時間変更！】1100msから1800msに引き伸ばし、セリフをじっくり見せてから割るように調整！
+    setTimeout(() => {
+        playRealGlassShatter();
+        spawn3DGlassParticles();
+        
+        noise.classList.remove('run-noise');
+        glass.classList.add('cracked');
+        
+        isKyokasuigetsuActivated = true;
+        if (currentSquadNum !== null) {
+            showSquad(currentSquadNum);
+        }
+    }, 1800);
+    
+    // ★全体の演出終了時間も後ろへずらして調整（2400ms → 3100ms）
+    setTimeout(() => {
+        text.classList.remove('show');
+        glass.style.transition = "opacity 0.8s";
+        glass.style.opacity = "0";
+    }, 3100);
+
+    // ★ヒビ割れリセット時間も同様に調整（3300ms → 4000ms）
+    setTimeout(() => {
+        glass.classList.remove('cracked');
+        glass.style.transition = "";
+    }, 4000);
+}
+</script>
+
+</body>
+</html>
